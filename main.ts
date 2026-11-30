@@ -3,8 +3,10 @@
 // The joke, and why it is built this way: a gym excuse needs one concrete,
 // instantly recognisable detail — the Fitbit counting the decision itself —
 // and then the turn: deciding not to go already burned the calories, so
-// the workout is technically done. Deadpan, no setup outside the line
-// itself, because the judge reads exactly one line.
+// the workout is technically done. That last clause is the whole joke: the
+// tracker is the witness, and the witness says the work is finished.
+// Deadpan, no setup outside the line itself, because the judge reads
+// exactly one line.
 //
 // The program writes that single line to /output/entry.txt (or
 // $MAKEFUN_OUTPUT_DIR/entry.txt when set, so it can be run locally). It
